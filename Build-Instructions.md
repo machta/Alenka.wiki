@@ -12,18 +12,19 @@ cd ..
 ```
 You can use cmake-gui in place of cmake to change some of the following options to customize the build configuration:
 
-* set [CMAKE_PREFIX_PATH](https://cmake.org/cmake/help/v3.5/variable/CMAKE_PREFIX_PATH.html) to specify Qt's install directory if needed (for example `/opt/Qt/5.8/gcc_64` on Linux, `C:/Qt/5.8/msvc2015_64` on Windows)
-* set [CMAKE_BUILD_TYPE](https://cmake.org/cmake/help/v3.5/variable/CMAKE_BUILD_TYPE.html) to switch between debug and release
+* set [`CMAKE_PREFIX_PATH`](https://cmake.org/cmake/help/v3.5/variable/CMAKE_PREFIX_PATH.html) to specify Qt's install directory if needed (for example `/opt/Qt/5.8/gcc_64` on Linux, `C:/Qt/5.8/msvc2015_64` on Windows)
+* on some systems you need to add to `CMAKE_PREFIX_PATH` the location of AMD APP SDK (e.g. on Linux set it to `/opt/Qt/5.8/gcc_64;/opt/AMDAPPSDK-3.0/lib/x86_64/sdk`)
+* set [`CMAKE_BUILD_TYPE`](https://cmake.org/cmake/help/v3.5/variable/CMAKE_BUILD_TYPE.html) to switch between debug and release
 * check ALENKA_STATIC_LINK to make a standalone Linux binary that works on both Ubuntu 14 and 16
 * check ALENKA_BUILD_TESTS to build unit-tests
 
 The rest of the instructions are OS specific.
  
 ## Linux
-First install the required tools and matio library. On a Debian-like system you can do this by using: 
+First install the required tools and matio library. On some Linux distributions you need to also install OpenGL headers. On a Debian-like system you can do this by running:
 
 ``` bash
-sudo apt install git cmake-gui build-essential libmatio-dev
+sudo apt install git cmake-gui build-essential libmatio-dev curl libgl1-mesa-dev
 ```
 
 Then use the usual cmake/make combination to make an out-of-source build. From the repository's root directory use:
