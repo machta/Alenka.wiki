@@ -1,9 +1,9 @@
 # Build Instructions
 This page describes steps needed to build Alenka from source. The command-line examples can be run using bash (or [git-bash](https://git-for-windows.github.io/) on Windows which is included in git's installer).
 
-Install Qt via the installer on their website. Select the "Qt 5.8 msvc2015 64/32-bit" package for Windows, or "Desktop gcc 64/32-bit" for Linux and Mac. Also select the "QtCharts" module.
+Install Qt via the installer on their website. Select the `Qt 5.8 msvc2015 64/32-bit` package for Windows, or `Desktop gcc 64/32-bit` for Linux and Mac. Also select the `QtCharts` module.
 
-First download the third-party libraries using the preprepared script:
+Then download the third-party libraries using the preprepared script:
 
 ``` bash
 cd libraries
@@ -38,7 +38,7 @@ make
 That should be all you need to do to build Alenka. Additionally you can use Qt Creator (or some other IDE) to open CMakeLists.txt file as a project. During project configuration redirect to the build directory we have just created. Then you can rebuild, run and debug the program directly from the IDE.
 
 ## Windows
-MSVC++ compiler can be acquired by installing Visual C++ Build Tools 2015. Choose "Custom Installation", and uncheck all options but "Windows 8.1 SDK". If you already have Visual Studio 2015, you probably don't need to install this.
+MSVC++ compiler can be acquired by installing Visual C++ Build Tools 2015. Choose `Custom Installation`, and uncheck all options but `Windows 8.1 SDK`. If you already have Visual Studio 2015, you probably don't need to install this.
 
 Now you have two options: you can use Qt Creator to generate a makefile-based project, or use cmake to generate a Visual Studio solution. The first approach can use only a single thread for compilation which can lead to some annoying build times. By choosing the second option you lose some of Qt Creator's functionality designed to work specifically with Qt.
 
