@@ -1,5 +1,6 @@
 # Alenka
-A Visualisation System for Biosignals
+#### A Visualization System for Bio Signals
+***
 
 ### Build Instructions
 
