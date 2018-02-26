@@ -35,7 +35,15 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 ```
 
-That should be all you need to do to build Alenka. Additionally you can use Qt Creator (or some other IDE) to open CMakeLists.txt file as a project. During project configuration redirect to the build directory we have just created. Then you can rebuild, run and debug the program directly from the IDE.
+That should be all you need to do to build Alenka.
+
+Additionally you can use Qt Creator (or some other IDE) to open CMakeLists.txt file as a project. During project configuration redirect to the build directory we have just created. Then you can rebuild, run and debug the program directly from the IDE.
+
+Qt Creator requires cmake 3.7 which is not included in the packages available for Ubuntu 14 and 16. You can install it from source by downloading the source archive from [cmake.org](https://cmake.org/download/), and then running the following command:
+```
+./bootstrap && make && sudo make install
+```
+This will install the latest cmake to `/usr/local` (taken from README.rst).
 
 ## Windows
 MSVC++ compiler can be acquired by installing Visual C++ Build Tools 2015. Choose `Custom Installation`, and uncheck all options but `Windows 8.1 SDK`. If you already have Visual Studio 2015, you probably don't need to install this.
