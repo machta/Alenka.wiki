@@ -1,10 +1,10 @@
 ## Video Player -- Video File Synchronization
 
-The video player can be shown by checking `Window -> Video Player` in the menu. It's purpose is to synchronize video files with current position in the EEG recording.
+The video player can be shown by checking `Window -> Video Player` in the menu. It's purpose is to synchronize video files with the current position in signal viewer.
 
 ### How to Open Video Files 
 
-The input files are resolved from a specific description of events (the last column in Event Manager). The video events must start with "video". The required format is:
+The input files are resolved from a specific description of events (the last column in Event Manager). The description must start with "video". The required format is:
 ```
 video OFFSET FILE_URL
 ```
@@ -12,9 +12,9 @@ A concrete example:
 ```
 video 2 file:///tmp/video1.mp4
 ```
-This means that when the current position in the signal browser overlaps with this event, the video player will open a file on path `/tmp/video1.mp4` and shift the position of the start of the video by 2 seconds. The length of the event determines how many seconds of the video file will be used. This can be used to display only a small part of the video.
+This means that when the current position in the signal browser overlaps with this event, the video player will open a file on path `/tmp/video1.mp4` and shift the position of the start of the video by 2 seconds. The length of the event determines how many seconds of the video file will be used. This can be used to display only a small part of the video. There are no other requirements on the details of the events, but it is useful to use all-channel events.
 
-There are no other requirements on the details of the events, but it is useful to use all-channel events. If the video events are overlapping, the one with the lower ID is selected.
+If the video events are overlapping, the one with the lower ID is selected.
 
 ### User Controls
 
@@ -23,4 +23,6 @@ There are two modes the video player can be in:
 * paused and
 * playback
 
-You can switch between them by pressing the play/pause button, or by pressing `Space` when you have focus on the EEG view. Playback mode will automatically advance the current position until it reaches the end of the event when it stops.
+You can switch between them by pressing the play/pause button, or by pressing `Space` when you have focus on the signal viewer (to change focus click into the middle of the main window where the signal is rendered). Playback mode will automatically advance the current position until it reaches the end of the event when it stops.
+
+You can expand the video player as you wish (possibly putting it on the second monitor) by undocking the window. You can do that by dragging the title of the window "Video Player".
