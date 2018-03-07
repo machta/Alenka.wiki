@@ -8,9 +8,10 @@ The input files are resolved from a specific description of events (the last col
 ```
 video OFFSET FILE_URL
 ```
-A concrete example:
+A concrete examples:
 ```
-video 2.0 file:///tmp/video1.mp4
+video 2.5 file:///tmp/video1.mp4
+video 2.0 file:///C:/Users/machta/Documents/ZSBS/samples/video1.wmv
 ```
 This means that when the current position in the signal browser overlaps with this event, the video player will open a file on path `/tmp/video1.mp4`. The file URL can be anything that [QUrl](http://doc.qt.io/qt-5/qurl.html#QUrl-2) accepts. The number at the second position is the offset of the start of the video in seconds. The length of the event determines how many seconds of the video file will be used. This can be used to display only a small part of the video. There are no other requirements on the details of the events, but it is useful to use all-channel events so that you can see when the video sample starts and ends.
 
