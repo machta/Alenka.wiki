@@ -24,7 +24,7 @@ The rest of the instructions are OS specific.
 First install the required tools and matio library. On some Linux distributions you need to also install OpenGL headers. On a Debian-like system you can do this by running:
 
 ``` bash
-sudo apt install git cmake-gui build-essential libmatio-dev curl libgl1-mesa-dev
+sudo apt install git cmake-gui build-essential libmatio-dev curl libgl1-mesa-dev opencl-headers ocl-icd-opencl-dev
 ```
 
 Then use the usual cmake/make combination to make an out-of-source build. From the repository's root directory use:
