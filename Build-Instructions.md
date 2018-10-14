@@ -1,7 +1,7 @@
 # Build Instructions
 This page describes steps needed to build Alenka from source. The command-line examples can be run using bash (or [git-bash](https://git-for-windows.github.io/) on Windows which is included in git's installer).
 
-Install Qt via the installer on their website. Select the `Qt 5.8 msvc2015 64/32-bit` package for Windows, or `Desktop gcc 64/32-bit` for Linux and Mac. Also select the `QtCharts` module.
+Install Qt via the installer on their website. Select the `Qt 5.9.5 msvc2015 64/32-bit` package for Windows, or `Desktop gcc 64/32-bit` for Linux and Mac. Also select the `QtCharts` module.
 
 Then download the third-party libraries using the preprepared script:
 
@@ -12,8 +12,8 @@ cd ..
 ```
 You can use cmake-gui in place of cmake to change some of the following options to customize the build configuration:
 
-* set [`CMAKE_PREFIX_PATH`](https://cmake.org/cmake/help/v3.5/variable/CMAKE_PREFIX_PATH.html) to specify Qt's install directory if needed (for example `/opt/Qt/5.8/gcc_64` on Linux, `C:/Qt/5.8/msvc2015_64` on Windows)
-* on some systems you need to add to `CMAKE_PREFIX_PATH` the location of AMD APP SDK (e.g. on Linux set it to `/opt/Qt/5.8/gcc_64;/opt/AMDAPPSDK-3.0/lib/x86_64/sdk`)
+* set [`CMAKE_PREFIX_PATH`](https://cmake.org/cmake/help/v3.5/variable/CMAKE_PREFIX_PATH.html) to specify Qt's install directory if needed (for example `/opt/Qt/5.9.5/gcc_64` on Linux, `C:/Qt/5.9.5/msvc2015_64` on Windows)
+* on some systems you need to add to `CMAKE_PREFIX_PATH` the location of AMD APP SDK (e.g. on Linux set it to `/opt/Qt/5.9.5/gcc_64;/opt/AMDAPPSDK-3.0/lib/x86_64/sdk`)
 * set [`CMAKE_BUILD_TYPE`](https://cmake.org/cmake/help/v3.5/variable/CMAKE_BUILD_TYPE.html) to switch between debug and release
 * check ALENKA_STATIC_LINK to make a standalone Linux binary that works on both Ubuntu 14 and 16
 * check ALENKA_BUILD_TESTS to build unit-tests
